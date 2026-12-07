@@ -61,9 +61,9 @@ The absorption of each height and rotation are appended into arrays and averaged
 intersect module package v1.2 found in https://pypi.org/project/intersect/  
 - This version of the intersect package must be used as the code is no longer maintained and will not work with the latest release of the package.
 
-Python v3.13.0 installed via miniforge (Conda)
+Python v3.13.0
 
-Spyder v6 installed via miniforge (Conda)
+Spyder v6
 
 Matplotlib v3.10.0
 
